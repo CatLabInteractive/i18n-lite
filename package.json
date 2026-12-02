@@ -1,7 +1,19 @@
 {
-  "name": "Easelbone",
-  "version": "0.1.0",
-  "main": "index.html",
+  "name": "@catlab/i18n-lite",
+  "version": "1.0.8",
+  "description": "Very simple i18n library for javascript.",
+  "main": "dist/scripts/i18n-lite.js",
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CatLabInteractive/i18n-lite.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "author": "CatLab Interactive",
   "devDependencies": {
     "bower": "^1.8.12",
